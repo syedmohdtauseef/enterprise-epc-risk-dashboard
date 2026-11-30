@@ -1,0 +1,501 @@
+ProjectName,PlannedProgress,ActualProgress,OpenRFI,VendorDelay,MaterialDelay,ManpowerAvailable,CostVariance,RiskLevel
+Refinery_1,75,59,18,0,1,70,3,Medium
+Refinery_2,52,31,0,1,0,78,12,Medium
+Power Plant_3,54,37,23,1,0,93,11,Medium
+Offshore Platform_4,57,29,26,0,0,76,13,High
+LNG Plant_5,64,64,22,1,0,54,10,Medium
+Power Plant_6,74,70,21,1,1,81,5,Medium
+Offshore Platform_7,91,70,20,1,0,79,8,High
+Offshore Platform_8,71,58,23,0,1,84,5,Medium
+Compressor Station_9,67,52,27,1,1,65,7,High
+Tank Farm_10,91,56,23,1,1,53,15,High
+Power Plant_11,63,28,6,0,1,100,4,Medium
+Pipeline_12,62,61,30,1,0,56,10,Medium
+Compressor Station_13,93,75,12,0,1,61,7,High
+Offshore Platform_14,61,41,18,1,1,90,14,High
+Tank Farm_15,56,34,27,1,1,81,16,High
+Offshore Platform_16,87,80,16,1,0,55,16,Medium
+Compressor Station_17,52,36,20,0,1,84,18,Medium
+Petrochemical_18,53,49,29,0,0,63,5,Medium
+Gas Processing_19,81,50,14,0,0,100,20,Medium
+Storage Terminal_20,69,40,9,1,0,70,16,High
+LNG Plant_21,48,14,26,1,0,59,6,High
+Petrochemical_22,73,47,5,0,1,93,1,Medium
+Storage Terminal_23,42,29,25,0,1,61,2,High
+Gas Processing_24,56,45,4,1,1,89,16,High
+Refinery_25,73,63,18,1,1,73,9,Medium
+Refinery_26,84,75,26,1,0,56,4,Medium
+Power Plant_27,43,36,5,0,0,81,20,Low
+LNG Plant_28,94,82,16,1,1,88,13,High
+Refinery_29,88,57,3,1,1,82,15,High
+LNG Plant_30,73,56,20,1,0,59,2,Medium
+Storage Terminal_31,45,26,22,1,1,54,5,High
+Petrochemical_32,49,27,26,1,0,61,6,High
+Gas Processing_33,56,25,10,1,0,71,10,Medium
+Offshore Platform_34,98,92,2,1,1,71,13,Medium
+Pipeline_35,47,19,7,0,1,63,16,High
+Refinery_36,40,23,21,1,0,79,14,High
+Storage Terminal_37,41,8,28,1,1,91,4,High
+Offshore Platform_38,83,79,14,1,0,94,19,Medium
+Power Plant_39,67,53,23,0,1,63,2,High
+Power Plant_40,63,51,1,1,1,94,14,High
+Storage Terminal_41,100,70,19,0,0,95,9,Medium
+Gas Processing_42,79,69,5,1,0,85,19,Medium
+Gas Processing_43,100,78,13,0,0,71,6,Medium
+LNG Plant_44,54,29,17,0,0,57,5,Medium
+Offshore Platform_45,72,60,12,0,0,91,4,Low
+Petrochemical_46,41,11,24,0,0,50,2,Medium
+Gas Processing_47,73,68,2,1,0,88,15,Medium
+Refinery_48,85,51,18,1,1,76,3,High
+Compressor Station_49,75,48,24,1,0,95,13,High
+Offshore Platform_50,74,49,0,1,1,98,3,Medium
+Refinery_51,69,37,9,1,1,90,1,Medium
+Compressor Station_52,52,38,16,0,0,63,7,Medium
+Petrochemical_53,41,20,13,0,0,81,5,Medium
+Refinery_54,66,40,7,0,1,59,11,High
+Gas Processing_55,65,38,0,0,1,53,13,High
+Petrochemical_56,62,44,14,0,0,62,9,Medium
+Power Plant_57,90,59,10,0,1,53,20,High
+Tank Farm_58,52,38,2,1,1,58,9,High
+Gas Processing_59,87,57,12,1,0,82,2,Medium
+Petrochemical_60,92,70,25,1,1,64,5,High
+Compressor Station_61,54,26,11,1,1,51,8,High
+LNG Plant_62,66,62,6,1,0,71,2,Low
+LNG Plant_63,92,62,16,1,0,82,8,Medium
+Gas Processing_64,41,33,9,0,1,92,19,Medium
+Pipeline_65,85,76,7,1,1,65,15,Medium
+Tank Farm_66,73,70,15,0,0,94,6,Low
+Refinery_67,90,58,8,1,0,71,19,High
+Refinery_68,90,58,1,0,1,72,8,Medium
+Refinery_69,69,53,3,0,0,52,4,Medium
+Tank Farm_70,91,85,21,1,1,88,9,Medium
+Petrochemical_71,93,78,15,1,1,64,20,High
+LNG Plant_72,78,70,4,1,1,53,20,High
+Tank Farm_73,94,63,18,0,1,80,20,High
+Petrochemical_74,78,69,26,0,0,76,9,Medium
+Compressor Station_75,84,62,13,0,0,67,14,Medium
+Offshore Platform_76,56,38,12,0,0,75,17,Medium
+Refinery_77,47,46,20,1,0,89,11,Medium
+LNG Plant_78,100,69,10,1,1,63,6,High
+Storage Terminal_79,43,26,15,0,1,55,4,Medium
+Gas Processing_80,87,77,22,1,0,80,1,Medium
+Tank Farm_81,82,70,9,1,0,66,11,Medium
+Power Plant_82,53,44,14,1,1,67,3,Medium
+Storage Terminal_83,43,22,30,0,1,64,16,High
+Storage Terminal_84,97,77,12,0,1,74,9,Medium
+Refinery_85,90,84,25,0,1,55,3,Medium
+LNG Plant_86,75,72,5,0,1,58,3,Medium
+Refinery_87,53,24,0,0,1,93,13,Medium
+Pipeline_88,70,36,29,1,0,55,10,High
+Tank Farm_89,60,58,15,0,1,91,10,Medium
+Compressor Station_90,45,33,6,1,0,92,12,Medium
+Pipeline_91,63,47,9,1,0,64,5,Medium
+Storage Terminal_92,46,28,6,0,1,51,4,Medium
+Pipeline_93,45,35,2,1,1,57,19,High
+Petrochemical_94,74,54,28,1,1,88,2,High
+Petrochemical_95,47,13,12,1,1,96,3,High
+Storage Terminal_96,76,66,25,1,1,86,15,High
+Refinery_97,52,52,6,0,0,66,11,Low
+Refinery_98,98,71,28,1,1,71,7,High
+Offshore Platform_99,63,47,13,0,0,91,6,Low
+Compressor Station_100,72,58,26,1,0,53,1,High
+Pipeline_101,48,13,1,1,0,52,12,High
+Tank Farm_102,58,52,22,0,0,58,13,Medium
+Tank Farm_103,94,80,28,1,0,87,7,Medium
+Compressor Station_104,87,52,21,1,1,77,16,High
+Tank Farm_105,69,37,9,0,0,75,14,Medium
+Gas Processing_106,44,22,0,1,0,74,16,High
+Power Plant_107,48,17,19,0,0,83,4,Medium
+Power Plant_108,70,40,26,0,0,50,18,High
+LNG Plant_109,58,23,11,1,1,84,20,High
+LNG Plant_110,93,65,24,0,0,74,9,Medium
+Pipeline_111,46,20,10,1,1,80,6,Medium
+Compressor Station_112,73,60,13,0,0,100,11,Medium
+Power Plant_113,64,62,24,0,0,88,0,Low
+Refinery_114,94,65,25,0,0,91,16,Medium
+Gas Processing_115,40,21,21,0,0,92,8,Medium
+Offshore Platform_116,54,37,6,1,1,71,20,High
+Pipeline_117,66,58,18,1,1,68,8,Medium
+Pipeline_118,98,92,0,0,0,76,4,Low
+Offshore Platform_119,94,86,27,1,1,84,7,Medium
+LNG Plant_120,96,91,19,0,0,77,15,Medium
+Storage Terminal_121,54,47,23,1,0,58,17,High
+Offshore Platform_122,83,73,30,0,1,86,1,Medium
+Refinery_123,90,65,27,1,0,82,3,Medium
+Compressor Station_124,55,54,26,1,0,68,13,Medium
+Refinery_125,55,54,26,1,1,77,19,High
+Petrochemical_126,64,36,24,1,1,72,0,High
+Pipeline_127,65,42,28,1,0,88,4,Medium
+Compressor Station_128,78,77,13,1,1,89,0,Medium
+Compressor Station_129,80,52,6,1,1,92,10,High
+Tank Farm_130,52,21,30,0,0,57,14,High
+Offshore Platform_131,66,58,4,1,0,78,6,Low
+Storage Terminal_132,77,57,22,1,0,57,11,High
+Petrochemical_133,49,15,5,1,1,55,16,High
+Petrochemical_134,50,20,23,0,0,86,9,Medium
+Storage Terminal_135,86,55,14,1,0,70,16,High
+Pipeline_136,98,81,1,0,1,91,10,Medium
+Storage Terminal_137,79,62,16,0,0,94,11,Medium
+Pipeline_138,70,50,5,1,0,91,18,Medium
+Compressor Station_139,96,94,1,1,1,83,16,Medium
+Storage Terminal_140,69,67,28,1,0,79,2,Medium
+Compressor Station_141,92,76,28,1,1,78,15,High
+Storage Terminal_142,89,68,20,1,0,98,4,Medium
+Power Plant_143,89,77,9,1,1,90,11,Medium
+Gas Processing_144,89,81,22,1,0,61,12,Medium
+Gas Processing_145,44,30,23,1,1,52,12,High
+Power Plant_146,75,72,22,0,0,71,0,Low
+Pipeline_147,59,33,13,0,0,80,7,Medium
+Pipeline_148,58,25,10,0,0,85,12,Medium
+Gas Processing_149,56,41,14,1,0,85,19,Medium
+Petrochemical_150,78,74,6,0,0,89,10,Low
+LNG Plant_151,41,36,1,1,1,60,14,High
+Pipeline_152,90,61,10,0,1,72,16,High
+Storage Terminal_153,72,55,27,0,1,73,16,High
+Pipeline_154,61,51,27,1,1,90,5,Medium
+Offshore Platform_155,44,29,30,1,0,71,17,High
+Pipeline_156,87,83,28,0,1,58,2,Medium
+Tank Farm_157,42,13,9,0,1,64,13,High
+Gas Processing_158,88,78,0,0,1,73,17,Medium
+LNG Plant_159,73,65,4,1,1,87,18,Medium
+Power Plant_160,85,55,13,0,0,63,17,High
+Refinery_161,56,25,13,0,0,80,0,Medium
+Power Plant_162,42,22,29,1,0,94,19,High
+Refinery_163,97,96,22,1,1,83,19,High
+Tank Farm_164,45,41,14,0,0,58,2,Low
+Storage Terminal_165,49,25,16,0,0,84,12,Medium
+Storage Terminal_166,73,66,26,0,1,99,4,Medium
+Refinery_167,87,62,2,0,1,70,7,Medium
+Power Plant_168,100,69,24,1,0,85,14,High
+Pipeline_169,80,56,5,0,1,71,1,Medium
+Storage Terminal_170,47,23,5,1,1,84,2,Medium
+Gas Processing_171,57,32,21,1,1,81,14,High
+Petrochemical_172,42,35,6,0,0,58,14,Medium
+Offshore Platform_173,45,27,4,1,1,98,1,Medium
+Pipeline_174,96,88,6,1,1,65,5,Medium
+LNG Plant_175,93,65,6,1,0,70,10,Medium
+Gas Processing_176,40,36,25,1,1,100,13,High
+Tank Farm_177,50,43,17,1,1,61,10,High
+Storage Terminal_178,72,56,0,1,1,83,5,Medium
+Tank Farm_179,85,60,6,1,1,96,16,High
+LNG Plant_180,58,29,7,1,1,100,15,High
+LNG Plant_181,79,67,13,1,0,63,4,Medium
+LNG Plant_182,72,37,20,0,1,77,3,Medium
+Gas Processing_183,74,59,24,1,0,55,10,High
+Offshore Platform_184,47,32,22,0,0,95,14,Medium
+Storage Terminal_185,59,58,13,1,1,61,14,High
+Petrochemical_186,61,42,10,1,1,100,15,High
+Offshore Platform_187,90,89,30,1,1,98,16,High
+Offshore Platform_188,93,90,29,1,1,73,11,High
+Pipeline_189,58,40,27,0,1,79,6,Medium
+Compressor Station_190,99,76,6,0,0,58,5,Medium
+Power Plant_191,57,57,27,1,0,53,8,Medium
+Compressor Station_192,71,55,1,0,1,67,14,Medium
+LNG Plant_193,59,50,29,0,0,80,9,Low
+Pipeline_194,43,38,0,0,0,79,4,Low
+Refinery_195,87,56,2,0,1,70,1,Medium
+Tank Farm_196,64,44,3,0,1,85,1,Medium
+Gas Processing_197,57,43,11,1,0,70,5,Medium
+Offshore Platform_198,67,59,24,1,0,77,19,Medium
+LNG Plant_199,98,82,2,0,0,60,14,Medium
+Power Plant_200,72,71,26,1,0,89,2,Medium
+Petrochemical_201,64,46,25,0,0,55,12,Medium
+Pipeline_202,81,71,5,1,0,98,13,Medium
+Storage Terminal_203,52,32,24,1,0,90,18,High
+Offshore Platform_204,99,96,27,0,1,53,0,Medium
+Storage Terminal_205,55,25,16,1,0,63,15,High
+Pipeline_206,80,73,10,0,0,72,12,Low
+Pipeline_207,44,41,12,1,0,65,0,Medium
+Offshore Platform_208,63,40,1,0,0,98,1,Low
+Offshore Platform_209,87,75,12,0,0,53,7,Medium
+Petrochemical_210,69,65,23,1,1,66,3,Medium
+Pipeline_211,77,67,11,0,0,64,11,Medium
+Compressor Station_212,46,28,24,1,1,77,0,High
+Refinery_213,68,66,4,1,1,97,6,Medium
+Gas Processing_214,73,38,26,0,0,91,4,Medium
+LNG Plant_215,92,57,27,1,0,73,10,High
+Power Plant_216,40,5,28,1,1,99,12,High
+Offshore Platform_217,50,44,9,0,0,50,4,Low
+Tank Farm_218,57,23,24,0,1,75,13,High
+Power Plant_219,47,29,18,1,1,90,13,High
+Compressor Station_220,77,77,0,1,0,94,15,Medium
+Power Plant_221,54,36,8,1,0,100,18,Medium
+Storage Terminal_222,48,32,25,0,0,97,3,Medium
+Refinery_223,92,66,20,1,0,65,8,High
+Offshore Platform_224,88,88,30,0,1,79,0,Medium
+Petrochemical_225,50,20,1,0,0,95,0,Low
+LNG Plant_226,81,74,30,0,1,67,4,Medium
+Storage Terminal_227,50,25,20,1,1,65,9,High
+Compressor Station_228,68,64,11,0,1,94,5,Low
+Gas Processing_229,86,79,4,1,0,64,7,Medium
+Refinery_230,97,96,18,0,0,61,18,Medium
+Offshore Platform_231,42,9,19,0,1,55,2,High
+Tank Farm_232,92,75,18,1,0,92,17,Medium
+LNG Plant_233,56,47,30,0,1,56,19,High
+LNG Plant_234,46,45,18,0,1,61,4,Medium
+Tank Farm_235,77,69,3,0,0,75,20,Low
+Power Plant_236,86,81,7,1,1,69,6,Medium
+Storage Terminal_237,96,89,30,0,1,53,14,High
+Gas Processing_238,58,57,29,1,0,59,10,Medium
+Gas Processing_239,61,33,6,0,0,91,17,Medium
+Offshore Platform_240,89,89,12,0,1,83,11,Medium
+Compressor Station_241,48,23,19,0,0,74,16,Medium
+Pipeline_242,92,69,6,0,0,75,0,Medium
+Storage Terminal_243,63,60,6,0,1,59,10,Medium
+Offshore Platform_244,46,25,20,0,0,84,16,Medium
+LNG Plant_245,57,27,18,1,1,66,8,High
+Offshore Platform_246,78,57,0,0,0,94,2,Low
+Compressor Station_247,70,54,18,1,0,84,13,Medium
+Petrochemical_248,85,61,12,1,1,81,17,High
+Tank Farm_249,55,32,15,0,1,79,20,High
+Power Plant_250,96,89,11,1,1,62,7,High
+Offshore Platform_251,96,85,30,0,0,99,2,Medium
+LNG Plant_252,76,55,10,1,0,51,2,Medium
+Refinery_253,72,48,28,0,0,97,7,Medium
+Compressor Station_254,90,78,22,0,1,89,11,Medium
+Petrochemical_255,94,75,6,0,1,61,14,High
+Gas Processing_256,46,16,3,1,0,78,6,Medium
+Storage Terminal_257,60,46,25,0,1,86,8,Medium
+Pipeline_258,80,69,25,0,1,81,13,High
+Gas Processing_259,69,62,10,0,0,94,2,Low
+Compressor Station_260,90,89,14,0,0,91,19,Low
+Petrochemical_261,57,53,20,1,1,55,17,High
+Storage Terminal_262,98,70,9,1,1,63,13,High
+Compressor Station_263,84,58,2,1,1,56,9,High
+Power Plant_264,71,38,15,1,1,92,6,High
+Pipeline_265,61,58,13,1,0,71,19,Medium
+Gas Processing_266,67,51,11,1,1,56,18,High
+LNG Plant_267,55,55,9,0,1,63,2,Medium
+Gas Processing_268,99,82,4,0,1,53,0,Medium
+Gas Processing_269,47,23,28,0,1,70,11,High
+Tank Farm_270,87,63,25,1,0,78,9,High
+Compressor Station_271,64,62,1,0,0,52,7,Low
+Offshore Platform_272,49,29,15,1,1,87,17,High
+Offshore Platform_273,51,36,15,0,1,59,3,Medium
+Compressor Station_274,43,11,24,0,1,99,4,Medium
+Tank Farm_275,59,28,17,0,0,70,17,Medium
+Offshore Platform_276,68,65,21,0,1,97,9,Medium
+Power Plant_277,62,34,5,0,0,56,13,Medium
+Tank Farm_278,59,39,6,0,1,82,20,Medium
+Gas Processing_279,80,67,9,0,0,89,4,Low
+Storage Terminal_280,61,35,13,1,0,88,12,Medium
+Refinery_281,63,36,20,1,0,54,9,High
+Storage Terminal_282,69,49,4,1,1,70,17,High
+Offshore Platform_283,73,38,16,1,1,65,17,High
+Refinery_284,98,95,5,1,1,77,15,Medium
+Storage Terminal_285,43,38,26,0,1,52,9,Medium
+Pipeline_286,49,46,18,0,1,61,17,Medium
+Tank Farm_287,98,88,5,0,1,66,17,Medium
+Tank Farm_288,74,40,24,0,1,83,14,High
+Gas Processing_289,51,47,9,0,1,85,4,Low
+Tank Farm_290,75,46,22,0,1,68,3,High
+Offshore Platform_291,49,28,3,1,0,73,12,Medium
+Storage Terminal_292,67,50,28,1,0,51,4,High
+Tank Farm_293,96,71,23,1,1,57,12,High
+Compressor Station_294,68,54,30,0,1,52,10,High
+Tank Farm_295,65,52,9,1,0,64,13,High
+Storage Terminal_296,74,48,21,0,0,75,9,Medium
+Storage Terminal_297,42,38,10,0,0,89,2,Low
+Gas Processing_298,63,29,20,1,1,95,17,High
+LNG Plant_299,43,43,10,0,0,79,1,Low
+Refinery_300,78,47,20,0,1,76,8,High
+Storage Terminal_301,63,59,11,1,1,94,8,Medium
+Storage Terminal_302,100,69,16,1,1,79,16,High
+Tank Farm_303,81,48,23,0,1,65,0,High
+Compressor Station_304,69,56,2,1,0,66,8,Medium
+Petrochemical_305,68,50,27,0,1,97,2,Medium
+Storage Terminal_306,41,25,1,1,1,83,14,High
+Petrochemical_307,67,58,5,0,0,60,1,Low
+Power Plant_308,49,25,19,1,1,74,17,High
+Power Plant_309,76,48,9,1,1,63,4,High
+LNG Plant_310,55,46,17,1,1,93,10,Medium
+Tank Farm_311,76,51,0,0,0,83,2,Low
+Refinery_312,66,51,2,0,0,99,5,Low
+Offshore Platform_313,53,43,8,1,1,57,0,Medium
+Power Plant_314,58,56,8,1,1,95,2,Medium
+Storage Terminal_315,41,25,24,1,0,63,13,High
+Power Plant_316,45,11,30,0,0,75,19,High
+Pipeline_317,57,51,4,1,1,65,2,Medium
+Offshore Platform_318,64,48,4,0,1,56,1,Medium
+Gas Processing_319,75,41,1,0,1,84,17,Medium
+Pipeline_320,76,44,16,1,0,70,17,High
+Refinery_321,71,41,27,1,0,90,11,High
+Storage Terminal_322,97,92,15,0,0,66,17,Medium
+Gas Processing_323,86,53,7,0,0,51,1,Medium
+Gas Processing_324,73,51,28,0,0,67,11,Medium
+Gas Processing_325,87,73,22,0,1,91,8,Medium
+LNG Plant_326,94,74,26,0,1,52,16,High
+Offshore Platform_327,52,40,16,1,1,97,5,Medium
+Gas Processing_328,51,24,7,1,0,94,18,Medium
+Pipeline_329,74,67,20,1,1,53,11,High
+Pipeline_330,82,57,3,0,0,60,17,Medium
+Tank Farm_331,95,94,16,0,1,86,4,Low
+Tank Farm_332,54,32,13,0,0,57,7,Medium
+Petrochemical_333,64,46,19,0,1,84,0,Medium
+Compressor Station_334,52,35,27,1,0,95,2,Medium
+Tank Farm_335,74,66,27,0,0,79,19,Medium
+Refinery_336,98,72,7,1,1,83,18,High
+Petrochemical_337,90,65,0,1,0,99,2,Medium
+Pipeline_338,87,72,22,1,1,93,13,High
+Storage Terminal_339,54,43,19,0,1,95,15,Medium
+Gas Processing_340,55,41,1,1,1,66,17,High
+Offshore Platform_341,60,52,5,1,0,66,16,Medium
+Tank Farm_342,100,69,23,1,0,54,19,High
+Power Plant_343,74,70,20,1,0,72,15,Medium
+Offshore Platform_344,50,29,14,1,0,98,2,Medium
+Offshore Platform_345,91,90,7,1,1,53,17,High
+Tank Farm_346,67,36,9,0,1,90,18,Medium
+Petrochemical_347,62,34,27,0,0,56,1,Medium
+Refinery_348,41,27,26,1,0,85,9,Medium
+Power Plant_349,83,80,27,0,1,82,19,Medium
+Tank Farm_350,41,10,27,0,1,55,5,High
+Tank Farm_351,82,50,7,1,1,79,20,High
+Tank Farm_352,43,20,2,0,0,98,16,Medium
+Refinery_353,92,67,15,0,0,66,13,Medium
+Petrochemical_354,50,47,11,1,1,61,15,High
+Power Plant_355,43,41,9,1,0,58,19,Medium
+Offshore Platform_356,87,53,27,1,1,72,0,High
+Tank Farm_357,64,62,30,1,1,73,14,High
+Tank Farm_358,50,32,10,0,1,89,10,Medium
+Compressor Station_359,91,90,23,0,0,90,11,Low
+Refinery_360,74,39,2,1,0,83,9,Medium
+Gas Processing_361,93,61,4,0,0,79,2,Medium
+Pipeline_362,88,80,16,0,1,90,3,Low
+LNG Plant_363,40,28,4,1,1,79,0,Medium
+Storage Terminal_364,76,57,5,1,0,99,4,Medium
+Power Plant_365,92,65,25,1,0,84,4,Medium
+Compressor Station_366,100,76,2,1,1,64,4,High
+Refinery_367,41,13,30,0,1,75,3,High
+Tank Farm_368,84,51,1,1,1,51,7,High
+Storage Terminal_369,98,90,15,0,1,100,1,Low
+Offshore Platform_370,71,71,5,1,0,74,16,Medium
+Storage Terminal_371,87,55,14,1,0,54,0,High
+Pipeline_372,54,19,21,1,0,71,4,High
+Gas Processing_373,68,57,21,1,0,85,14,High
+Compressor Station_374,90,85,26,0,0,85,15,Medium
+LNG Plant_375,83,69,7,0,0,59,10,Medium
+Compressor Station_376,89,79,29,1,0,91,12,Medium
+Tank Farm_377,100,89,9,0,1,99,3,Medium
+Petrochemical_378,93,70,18,1,1,63,4,High
+Tank Farm_379,74,52,13,1,0,94,16,High
+LNG Plant_380,68,34,24,0,0,81,15,Medium
+Petrochemical_381,84,55,23,0,0,54,0,Medium
+Storage Terminal_382,44,23,29,1,1,94,6,High
+Offshore Platform_383,96,88,13,0,0,67,9,Low
+LNG Plant_384,54,49,1,0,0,54,2,Low
+Refinery_385,51,45,30,0,0,86,13,Medium
+Pipeline_386,95,65,1,1,1,73,18,High
+Offshore Platform_387,96,72,7,1,1,68,8,High
+Tank Farm_388,59,29,19,0,1,85,19,High
+Gas Processing_389,76,49,7,1,1,57,5,High
+Offshore Platform_390,40,30,1,1,0,79,17,Medium
+Gas Processing_391,70,53,21,1,0,60,20,High
+Offshore Platform_392,99,83,18,0,0,59,14,Medium
+LNG Plant_393,62,54,24,1,1,56,20,High
+LNG Plant_394,89,85,24,0,1,93,19,Medium
+Pipeline_395,61,51,1,1,0,54,4,Medium
+Storage Terminal_396,80,64,29,1,1,56,10,High
+Storage Terminal_397,55,21,15,0,0,95,19,Medium
+Refinery_398,60,35,10,1,1,61,6,High
+Pipeline_399,46,16,17,0,0,84,7,Medium
+Tank Farm_400,42,28,21,1,0,87,5,Medium
+Petrochemical_401,82,53,22,1,0,64,0,High
+LNG Plant_402,60,53,27,1,1,80,9,Medium
+Offshore Platform_403,83,66,20,1,0,90,17,Medium
+Tank Farm_404,76,76,8,1,1,74,16,Medium
+Compressor Station_405,61,58,21,0,0,91,5,Low
+Power Plant_406,40,7,16,1,1,61,16,High
+Gas Processing_407,47,24,29,0,0,98,9,Medium
+Tank Farm_408,57,28,25,1,1,98,1,High
+LNG Plant_409,62,61,7,1,1,72,18,Medium
+Compressor Station_410,80,48,29,0,1,77,13,High
+Power Plant_411,66,62,14,1,1,85,18,Medium
+Offshore Platform_412,47,16,27,0,1,88,18,High
+Petrochemical_413,45,16,1,1,0,56,3,Medium
+Refinery_414,42,7,29,1,1,77,10,High
+LNG Plant_415,84,79,11,1,1,82,10,Medium
+Tank Farm_416,100,93,10,0,0,91,20,Low
+Petrochemical_417,60,26,4,0,1,74,8,Medium
+Refinery_418,95,92,2,1,0,98,6,Low
+Power Plant_419,85,53,14,0,0,83,15,Medium
+Pipeline_420,43,16,1,0,1,74,18,High
+Compressor Station_421,79,56,8,1,1,77,3,High
+Gas Processing_422,53,43,19,0,0,69,15,Medium
+Compressor Station_423,69,39,20,1,0,62,16,High
+Refinery_424,59,34,7,1,0,81,1,Medium
+Refinery_425,84,79,29,1,0,59,2,Medium
+Refinery_426,41,35,18,1,1,81,17,Medium
+Petrochemical_427,87,55,27,1,0,100,18,High
+Refinery_428,76,54,7,1,0,51,8,High
+Storage Terminal_429,100,100,13,0,0,92,3,Low
+Pipeline_430,77,71,29,0,0,73,17,Medium
+Storage Terminal_431,84,69,13,1,1,78,12,High
+Compressor Station_432,40,29,9,0,1,75,8,Medium
+Refinery_433,48,42,6,0,0,66,16,Low
+Gas Processing_434,76,65,13,0,0,81,4,Low
+Offshore Platform_435,65,43,21,0,1,88,1,Medium
+Pipeline_436,70,40,16,1,0,95,16,High
+Refinery_437,87,83,3,1,1,84,2,Medium
+Offshore Platform_438,55,27,5,1,0,100,11,Medium
+Petrochemical_439,41,40,19,1,0,50,19,Medium
+Power Plant_440,76,53,21,0,0,91,12,Medium
+Storage Terminal_441,62,43,3,0,1,73,13,Medium
+Offshore Platform_442,43,33,16,1,0,57,20,Medium
+Compressor Station_443,86,80,2,0,1,64,19,Medium
+Offshore Platform_444,100,78,3,0,0,71,3,Medium
+Pipeline_445,83,64,12,0,0,88,2,Low
+Tank Farm_446,67,38,6,0,0,64,2,Medium
+Compressor Station_447,50,19,8,0,1,54,7,High
+Offshore Platform_448,69,48,27,1,0,79,16,High
+Pipeline_449,97,77,0,0,0,62,8,Medium
+Compressor Station_450,96,84,28,1,1,76,3,High
+Refinery_451,52,52,30,1,1,87,8,Medium
+Compressor Station_452,94,71,23,0,1,76,0,High
+LNG Plant_453,87,82,28,1,1,69,11,High
+Refinery_454,95,85,13,0,0,76,2,Low
+Tank Farm_455,76,47,24,0,0,58,2,Medium
+LNG Plant_456,83,62,3,1,1,56,3,High
+Pipeline_457,40,33,17,1,1,81,9,Medium
+Refinery_458,86,69,26,1,0,57,0,High
+Offshore Platform_459,54,38,0,1,1,95,19,High
+Refinery_460,83,48,26,0,0,92,10,Medium
+Offshore Platform_461,90,81,13,1,0,91,12,Medium
+Power Plant_462,53,32,11,0,1,57,14,High
+LNG Plant_463,72,52,6,1,1,83,11,Medium
+Gas Processing_464,59,44,23,1,1,64,19,High
+Compressor Station_465,79,79,11,0,0,57,8,Medium
+Pipeline_466,97,62,12,1,1,75,10,High
+Power Plant_467,70,56,3,1,0,73,14,Medium
+Pipeline_468,77,55,10,0,1,67,15,High
+Power Plant_469,82,50,11,0,0,69,13,Medium
+Petrochemical_470,98,72,19,1,1,73,4,High
+Gas Processing_471,61,43,23,0,0,98,19,Medium
+Offshore Platform_472,44,17,24,0,0,80,4,Medium
+Offshore Platform_473,90,63,7,1,0,50,0,Medium
+Tank Farm_474,99,74,1,0,1,97,16,Medium
+Petrochemical_475,85,52,7,1,1,55,12,High
+Petrochemical_476,71,63,0,1,0,94,14,Medium
+Tank Farm_477,68,53,11,1,1,72,18,High
+Gas Processing_478,66,53,19,0,1,67,19,High
+Storage Terminal_479,68,55,28,0,1,70,15,High
+Compressor Station_480,52,46,5,1,1,73,14,Medium
+Refinery_481,91,69,20,0,1,59,12,High
+Power Plant_482,70,61,8,1,1,99,11,Medium
+Tank Farm_483,83,81,12,0,0,58,17,Medium
+Tank Farm_484,90,60,2,0,1,67,12,Medium
+LNG Plant_485,78,56,28,0,0,78,10,Medium
+Gas Processing_486,94,70,1,0,1,98,20,Medium
+Tank Farm_487,65,43,0,0,1,68,20,High
+Petrochemical_488,67,61,13,1,1,63,16,High
+Offshore Platform_489,98,75,7,0,0,50,9,Medium
+Pipeline_490,76,73,29,1,1,56,3,High
+Gas Processing_491,85,50,2,1,1,59,20,High
+Refinery_492,84,60,0,1,1,100,14,High
+Petrochemical_493,92,81,7,1,1,70,19,High
+Storage Terminal_494,81,57,11,1,0,69,10,High
+Tank Farm_495,56,36,11,1,1,93,1,Medium
+LNG Plant_496,60,39,4,0,0,63,4,Medium
+Power Plant_497,89,71,14,1,0,90,10,Medium
+Compressor Station_498,89,89,16,1,1,82,6,Medium
+Petrochemical_499,49,45,14,0,1,94,5,Low
+Power Plant_500,48,16,4,0,0,96,5,Low
