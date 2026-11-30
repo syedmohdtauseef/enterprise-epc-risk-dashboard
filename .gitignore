@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+
+.env
+
+*.pkl
+*.joblib
+
+.idea/
+.vscode/
+
+data/
+
+*.log
